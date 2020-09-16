@@ -1,5 +1,3 @@
-# Watermelon Framework
-
 ## Database Usage
 
 ### Dir
