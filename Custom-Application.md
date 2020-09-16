@@ -15,14 +15,10 @@ java
 
 ## Application init
 
-To initiate the BaseApplication create MyApplication.java in /global.
-
-And the `MyApplication.java` have to implement `initate()` method.
-
-In this method you should add initators into `Initializer`.
-
-The initiator can be `DatabaseInitiator`, `SharedPreferenceInitiator`, `FontInitiator` or any of `Initializable` implementation.
-
+To initiate the BaseApplication create MyApplication.java in /global.  
+And the `MyApplication.java` have to implement `initate()` method.  
+In this method you should add initators into `Initializer`.  
+The initiator can be `DatabaseInitiator`, `SharedPreferenceInitiator`, `FontInitiator` or any of `Initializable` implementation.  
 It will be classfied by tag names.
 
 ```java
