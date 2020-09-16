@@ -27,7 +27,7 @@ java
   ...
 ```
 
-## Database init
+### Database init
 
 To initiate the Room database create AppDatabase.java in /global/db/version.  
 And the `MyApplication.java` have to initiate `DatabaseInitiator.java`.
@@ -47,7 +47,15 @@ public class MyApplication extends BaseApplication {
 ```
 
 
-## Database Migration
+### Database Migration
+
+#### Path
+
+/packagePath
+/packagePath/global/db/version
+
+#### Desc
+
 If your app need migration to the next version. Create `MyMigrationContainer.java` at /global/db/version as the `AppDatabase.java`.  
 And add the container in BaseApplication.
 
@@ -95,7 +103,15 @@ public class MyMigrationContainer extends MigrationContainer {
 }
 ```
 
-## Database CRUD
+### Database CRUD
+
+#### Path
+
+/packagePath/domain/[domainName]/dao
+/packagePath/domain/[domainName]/model
+/packagePath/domain/[domainName]/viewmodel
+
+#### Desc
 
 Add DAOs
 
