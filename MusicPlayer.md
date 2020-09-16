@@ -16,11 +16,23 @@ java
 
 ### Player init
 
+#### Path
+
+/packagePath/domain/[domainName]/viewmodel
+
+#### Desc
+
 The player that can be controlled has to implement `Playable` interface.  
 Also the player can be ExoPlayer(google) or MediaPlayer(Android) and it will called by PlayManager.  
 
 The PlayManager is global player that only one.
 
+```
+[ViewModel]    <-> [PlayManager]
+[ViewModel...] <->
+```
+
+#### Code
 
 ```java
 public class PlayerViewModel extends MyBaseViewModel implements Playable<Music> {
