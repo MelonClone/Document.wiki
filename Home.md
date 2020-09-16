@@ -334,6 +334,7 @@ The DataSource of Model have some DAO objects. That will call the Room by annota
 
 [App init] -> [Room init]
 
+
 [Model(DataSource)] <-> [Dao] <-> [RoomDatabase]
 
 </br>
@@ -388,6 +389,8 @@ It is emmited events (Such as a click, a drag or a pinch etc...) by users.
 The View have viewModels and Fragments.
 
 [UserInteraction] <-> [View] <-> [ViewModel]
+
+
                              <-> [Fragment, CustumView, Adapter]
 
 #### Code
@@ -437,6 +440,8 @@ The Activity hand over thier viewModels to adapter.
 If adapter need data they can use viewModel.
 
 [View] <-> [Adapter] <-> [ViewModel]
+
+
                      <-> [Fragment, CustumView]
 
 </br>
@@ -453,6 +458,8 @@ It is shown on each layout(or view) by activity.
 This has own lifecycle but it exist only inside of activity.
 
 [Activity] <-> [Fragment] <-> [ViewModel]
+
+
                           <-> [Adapter]
 
 
@@ -531,6 +538,8 @@ the View event process. Model calling. Callback control etc.
 This ViewModel extends androidx.lifecycle.ViewModel. So it has own lifecycle. Also it can be shared with the other views.
 
  [View] <-> [ViewModel] <-- Callback --> [Model]
+
+
  [View] <->
 
 #### Code
@@ -587,6 +596,8 @@ java
 ```
 
 [ViewModel] <--RepoCallback--> [Model(Repository)] <--Callback--> [HttpManager] <--Retrofit-----------> [network.services.Service]
+
+
                                                                                 <--HttpUrlConnection--> [Target URL, Method]
 
 ## Usage 
