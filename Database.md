@@ -1,3 +1,5 @@
+# Watermelon Framework
+
 ## Database Usage
 
 ### Dir
@@ -29,8 +31,7 @@ java
 
 ## Database init
 
-To initiate the Room database create AppDatabase.java in /global/db/version. 
-
+To initiate the Room database create AppDatabase.java in /global/db/version.  
 And the `MyApplication.java` have to initiate `DatabaseInitiator.java`.
 
 ```java
@@ -49,9 +50,7 @@ public class MyApplication extends BaseApplication {
 
 
 ## Database Migration
-
-If your app need migration to the next version. Create `MyMigrationContainer.java` at /global/db/version as the `AppDatabase.java`.
-
+If your app need migration to the next version. Create `MyMigrationContainer.java` at /global/db/version as the `AppDatabase.java`.  
 And add the container in BaseApplication.
 
 ```java
