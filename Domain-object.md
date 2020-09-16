@@ -25,9 +25,13 @@ java
   ...
 ```
 
+```
 [View] <-> [ViewModel] <--Callback--> [Model(DataSource)] <--Callback--> [Dao] <--Domain--> [RoomDatabase]
+```
 
 ## Usage 
+
+- - -
 
 ### DAO
 
@@ -36,17 +40,17 @@ java
 /pacakgePath/domain/[domainName]/dao
 
 #### Desc
-
 This dao class is room DAO.  
 If you use room database. The MainApplication will initiate RoomDatabase.class. And AppDatabase which your RoomDatabase class will find the DAOs.  
-The DataSource of Model have some DAO objects. That will call the Room by annotation.
 
+The DataSource of Model have some DAO objects. That will call the Room by annotation.  
+
+```
 [App init] -> [Room init]  
 [Model(DataSource)] <-> [Dao] <-> [RoomDatabase]
+```
 
-</br>
 - - -
-</br>
 
 ### Domain
 
@@ -59,7 +63,10 @@ The DataSource of Model have some DAO objects. That will call the Room by annota
 POJO class  
 implements `org.watermelon.framework.global.model.domain.Domain`, `androidx.room.Entity`  
 the Domain is handled by viewModel.  
+
+```
 [ViewModel] <--Callback--> [Model(DataSource)] <--Callback--> [Dao] <--Domain--> [RoomDatabase]
+```
 
 ```java
 public class SomeDomain implements Domain {
@@ -67,9 +74,7 @@ public class SomeDomain implements Domain {
 }
 ```
 
-</br>
 - - -
-</br>
 
 ### Model
 
@@ -85,22 +90,25 @@ The Repository is HTTP Model. So they are send http messages to the server and c
 The DataSource is Database Model. So it call the local database(SQLite, Room) also callback to viewModel the result of database as well.  
 The Model is abstracted class. If you need some static datas by files or anything.
 
-</br>
 - - -
-</br>
 
 ### View (Activity)
+
 #### Path
+
 /pacakgePath/domain/[domainName]/view/activity
 
 #### Desc
+
 Mother View class. It sharing its lifecycle and context.  
 Activity is actual screen (users can see).  
 It is emmited events (Such as a click, a drag or a pinch etc...) by users.  
 The View have viewModels and Fragments.  
 
+```
 [UserInteraction] <-> [View] <-> [ViewModel]  
                              <-> [Fragment, CustumView, Adapter]
+```
 
 #### Code
 
@@ -134,39 +142,44 @@ public class SomeActivity extends BaseActivity {
 }
 ```
 
-</br>
 - - -
-</br>
 
 ### View (Adapter)
+
 #### Path
+
 /pacakgePath/domain/[domainName]/view/adapter
 
 #### Desc
+
 Adapter is view but it has own view layout.  
 Also the layout can be changed without activity control.  
 The Activity hand over thier viewModels to adapter.  
 If adapter need data they can use viewModel.  
 
-[View] <-> [Adapter] <-> [ViewModel]  
+```
+[View] <-> [Adapter] <-> [ViewModel]
                      <-> [Fragment, CustumView]
+```
 
-</br>
 - - -
-</br>
 
 ### View (Fragment)
+
 #### Path
+
 /pacakgePath/domain/[domainName]/view/fragment
 
 #### Desc
+
 Fragment is slice of activity.  
 It is shown on each layout(or view) by activity.  
 This has own lifecycle but it exist only inside of activity.  
 
-[Activity] <-> [Fragment] <-> [ViewModel]  
+```
+[Activity] <-> [Fragment] <-> [ViewModel]
                           <-> [Adapter]
-
+```
 
 #### Code
 
@@ -229,21 +242,24 @@ public class SearchMainFragment extends BaseFragment {
 }
 ```
 
-</br>
 - - -
-</br>
 
 ### ViewModel
+
 #### Path
+
 /pacakgePath/domain/[domainName]/viewmodel
 
 #### Desc
+
 Main buiseness logic will be here.  
 the View event process. Model calling. Callback control etc.  
 This ViewModel extends androidx.lifecycle.ViewModel. So it has own lifecycle. Also it can be shared with the other views.  
 
- [View] <-> [ViewModel] <-- Callback --> [Model]  
+```
+ [View] <-> [ViewModel] <-- Callback --> [Model]
  [View] <->
+```
 
 #### Code
 
