@@ -1,4 +1,4 @@
-## MusicPlayer Usage
+## MediaPlayer Usage
 
 ### Dir
 ```
