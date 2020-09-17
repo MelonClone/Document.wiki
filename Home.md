@@ -6,5 +6,14 @@
 - [Database](https://github.com/MelonClone/Document/wiki/Database)
 - [Domain object](https://github.com/MelonClone/Document/wiki/Domain-object)
 - [Image Loader](https://github.com/MelonClone/Document/wiki/Image-Loader)
-- [MusicPlayer](https://github.com/MelonClone/Document/wiki/MusicPlayer)
+- [MediaPlayer](https://github.com/MelonClone/Document/wiki/MediaPlayer)
 - [Network](https://github.com/MelonClone/Document/wiki/Network)
+- SNS
+- - Kakao
+- - Naver
+- - Facebook
+- - Gmail
+- Notification
+- Service
+- Widget
+- Image Editor
