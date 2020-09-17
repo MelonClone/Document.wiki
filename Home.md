@@ -9,10 +9,10 @@
 - [MediaPlayer](https://github.com/MelonClone/Document/wiki/MediaPlayer)
 - [Network](https://github.com/MelonClone/Document/wiki/Network)
 - SNS
-- - Kakao
-- - Naver
-- - Facebook
-- - Gmail
+  - Kakao
+  - Naver
+  - Facebook
+  - Gmail
 - Notification
 - Service
 - Widget
